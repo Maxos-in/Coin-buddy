@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050506">
+  <meta name="description" content="CoinBuddy — your money, your buddy. Track expenses, subscriptions and savings with privacy-first local storage.">
+  <title>CoinBuddy — Your Money. Your Buddy.</title>
+  <link rel="icon" href="assets/coinbuddy.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" data-route="home" aria-label="CoinBuddy home">
+        <img src="assets/coinbuddy.svg" alt="" class="brand-mark">
+        <span><strong>CoinBuddy</strong><small>Your Money. Your Buddy. ✨</small></span>
+      </a>
+      <button class="icon-button notification-button" id="notifications" aria-label="Notifications"><span class="bell">♧</span><i></i></button>
+    </header>
+
+    <main id="view" aria-live="polite"></main>
+
+    <nav class="bottom-dock" aria-label="Main navigation">
+      <button class="nav-item active" data-route="home"><span>⌂</span><small>Home</small></button>
+      <button class="nav-item" data-route="expenses"><span>▱</span><small>Expense</small></button>
+      <button class="nav-item" data-route="subscriptions"><span>♛</span><small>Subscriptions</small></button>
+      <button class="nav-item profile-nav" data-route="profile"><span>♙</span><small>Profile</small></button>
+    </nav>
+    <div class="safe-bottom"></div>
+  </div>
+
+  <dialog id="modal" class="modal">
+    <form method="dialog" class="modal-card" id="modal-form">
+      <div class="modal-head"><h2 id="modal-title">Add item</h2><button class="icon-button close-modal" value="cancel" aria-label="Close">×</button></div>
+      <div id="modal-content"></div>
+      <div class="modal-actions"><button class="button ghost" value="cancel">Cancel</button><button class="button primary" id="modal-save" value="default">Save</button></div>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
